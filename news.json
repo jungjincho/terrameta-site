@@ -1,5 +1,45 @@
 [
   {
+    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+    "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+    "publishedAt": "2026-12-01T20:42:45Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_2000,h_1125,c_limit/Science_Elonneuralink_v3.jpg",
+    "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization."
+  },
+  {
+    "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+    "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+    "publishedAt": "2026-12-01T16:08:37Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_2400,h_1350,c_limit/Losing-Our-Greats-Culture.jpg",
+    "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed."
+  },
+  {
+    "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+    "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+    "publishedAt": "2026-12-01T15:21:28Z",
+    "source": "The Verge",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0,10.749469186438,100,78.501061627125",
+    "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where lawmakers will question him over the nat…"
+  },
+  {
+    "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+    "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+    "publishedAt": "2026-12-01T11:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_2496,h_1404,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg",
+    "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted “Blade Runner 2099\" to have a “sunshine noir” look. The secret? No AI."
+  },
+  {
+    "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions | TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "publishedAt": "2026-12-01T08:31:32Z",
+    "source": "TechCrunch",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg?resize=1200,800",
+    "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
+  },
+  {
     "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
     "url": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
     "publishedAt": "2026-11-30T14:36:43Z",
@@ -46,53 +86,5 @@
     "source": "The Verge",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Michelle_Yeoh_as_Olwen_in_Blade_Runner_2099_-_Credit_Clay_Enos_for_Prime_3000.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
     "summary": "As a longtime fan of the films, Blade Runner 2099 showrunner Silka Luisa says she was more excited than scared when it came to adapting the series for TV. The new show is set 50 years after the 2017 film Blade Runner 2049 and imagines a bleak future where art…"
-  },
-  {
-    "title": "Inside Nvidia, Not Everyone Is Celebrating Jensen Huang’s Return",
-    "url": "https://www.wired.com/story/inside-nvidia-not-everyone-is-celebrating-jensen-huangs-return/",
-    "publishedAt": "2026-11-24T01:35:38Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b0489fe20864bfc4bb456b5/16:9/w_2400,h_1350,c_limit/Jensen-Huang-Tells-Nvidia-Employees-Business-2300373740.jpg",
-    "summary": "Some saw Huang’s resignation as an opportunity for culture change at the chip giant. “If Jensen comes back, I’m not doing any HR trainings ever again,” one employee said."
-  },
-  {
-    "title": "Nvidia Is Powering Brain-Computer Interfaces Now",
-    "url": "https://www.wired.com/story/nvidia-is-powering-brain-computer-interfaces-now/",
-    "publishedAt": "2026-11-23T13:11:48Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b00bf3096143f394c42fff6/16:9/w_2048,h_1152,c_limit/Nvidia-Powering%20Brain-Computer-Interfaces-mary-connexus-control-unit-Science.jpg",
-    "summary": "Brain-computer interface company Paradromics is using Nvidia’s computing hardware and software to process brain data."
-  },
-  {
-    "title": "A Former DOGE Operative Won a Federal Contract. Then Things Got Messy",
-    "url": "https://www.wired.com/story/he-worked-with-doge-now-hes-bidding-for-government-contracts/",
-    "publishedAt": "2026-11-23T11:30:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6afc64e8276fa364fc470b47/16:9/w_2400,h_1350,c_limit/111726-NDS%20Gov%20Contract.jpg",
-    "summary": "Canadian citizen Yat Choi moved from DOGE to the National Design Studio before launching his own company, Govmaxxing."
-  },
-  {
-    "title": "How Silicon Valley lost the public, with Crooked Media’s Jon Favreau",
-    "url": "https://www.theverge.com/podcast/1036484/jon-favreau-pod-save-america-offline-crooked-media-trump-big-tech-ai-2028-election",
-    "publishedAt": "2026-11-19T13:55:56Z",
-    "source": "The Verge",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DCD-Jon-Favreau.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
-    "summary": "Today, I’m talking with Jon Favreau, a political commentator and cofounder of Crooked Media. You probably know Jon best from a little show called Pod Save America, which Jon started with a group of fellow Obama staffers in the wake of Donald Trump’s election …"
-  },
-  {
-    "title": "Anthropic’s Record-Breaking IPO Highlights the AI Giant’s Worst Enemy—Itself",
-    "url": "https://www.wired.com/story/anthropics-record-breaking-ipo-highlights-the-ai-giants-worst-enemy-itself/",
-    "publishedAt": "2026-11-19T12:00:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6afdeccab8b6cf0d23988257/16:9/w_2496,h_1404,c_limit/Anthropic-IPO-Business-2297744238.jpg",
-    "summary": "Investors betting a barnstorming $107 billion will weigh whether the company’s AI safety strategy and growing public anger towards data centers could impact its growth."
-  },
-  {
-    "title": "Sam Altman says his life is so weird that he's unfazed by Andrew Garfield portraying him in upcoming movie",
-    "url": "https://techcrunch.com/2026/11/18/sam-altman-says-his-life-is-so-weird-that-hes-unfazed-by-andrew-garfield-portraying-him-in-upcoming-movie/",
-    "publishedAt": "2026-11-18T20:07:01Z",
-    "source": "TechCrunch",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
-    "summary": "Sam Altman says his life is so weird that he's unfazed by Andrew Garfield portraying him in upcoming movietechcrunch.com"
   }
 ]
