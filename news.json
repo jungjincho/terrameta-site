@@ -1,5 +1,21 @@
 [
   {
+    "title": "Uncrustables Is the Nvidia of Snacks",
+    "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+    "publishedAt": "2026-12-04T15:39:27Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b12d4e46098fa78b7518756/16:9/w_2400,h_1350,c_limit/GettyImages-2307926243.jpg",
+    "summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think."
+  },
+  {
+    "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+    "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+    "publishedAt": "2026-12-04T12:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b120fbd3d7bcd95c5d5fb80/16:9/w_1600,h_900,c_limit/Funneled-Into-Looksmaxxing-Culture.jpg",
+    "summary": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm."
+  },
+  {
     "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties | TechCrunch",
     "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
     "publishedAt": "2026-12-03T15:49:22Z",
@@ -70,21 +86,5 @@
     "source": "TechCrunch",
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg?resize=1200,800",
     "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
-  },
-  {
-    "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
-    "url": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
-    "publishedAt": "2026-11-30T14:36:43Z",
-    "source": "The Verge",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_02.jpg?quality=90&strip=all&crop=0,12.339110464558,100,75.321779070884",
-    "summary": "President Donald Trump may still be celebrating Jensen Huang's return to Nvidia as CEO after his direct intervention, but the vibe on Capitol Hill remains tense. Even several of the president's allies are hesitant about Huang's reinstatement after just 11 day…"
-  },
-  {
-    "title": "AI is creating a ‘future shock’ for businesses: 5 ways to adapt today",
-    "url": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
-    "publishedAt": "2026-11-29T15:00:16Z",
-    "source": "ZDNet",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1376358867.jpg?resize=1200,675",
-    "summary": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost."
   }
 ]
