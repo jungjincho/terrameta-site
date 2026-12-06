@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "publishedAt": "2026-12-05T14:09:12Z",
+    "source": "The Verge",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+    "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real …"
+  },
+  {
     "title": "Uncrustables Is the Nvidia of Snacks",
     "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
     "publishedAt": "2026-12-04T15:39:27Z",
@@ -78,13 +86,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_2496,h_1404,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg",
     "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted “Blade Runner 2099\" to have a “sunshine noir” look. The secret? No AI."
-  },
-  {
-    "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions | TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-    "publishedAt": "2026-12-01T08:31:32Z",
-    "source": "TechCrunch",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg?resize=1200,800",
-    "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
   }
 ]
