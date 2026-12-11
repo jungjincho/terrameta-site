@@ -1,5 +1,13 @@
 [
   {
+    "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+    "publishedAt": "2026-12-10T08:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/16:9/w_2400,h_1350,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
+    "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory."
+  },
+  {
     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
     "publishedAt": "2026-12-09T11:21:14Z",
@@ -86,13 +94,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_2000,h_1125,c_limit/Science_Elonneuralink_v3.jpg",
     "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization."
-  },
-  {
-    "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-    "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-    "publishedAt": "2026-12-01T16:08:37Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_2400,h_1350,c_limit/Losing-Our-Greats-Culture.jpg",
-    "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed."
   }
 ]
