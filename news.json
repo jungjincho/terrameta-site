@@ -1,5 +1,13 @@
 [
   {
+    "title": "8 ways AI agents changed our holiday shopping during Cyber Week",
+    "url": "https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/",
+    "publishedAt": "2026-12-10T18:10:47Z",
+    "source": "ZDNet",
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/aishoppingGettyImages-2151984085.jpg?resize=1200,675",
+    "summary": "Retailers with shopper agents grew sales 69% faster than traditional retailers, according to Salesforce research."
+  },
+  {
     "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
     "publishedAt": "2026-12-10T08:00:00Z",
@@ -86,13 +94,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b0f053cb2dea59f7d9bac67/16:9/w_2496,h_1404,c_limit/Best-Books-on-Kindle-Culture-1241076429.jpg",
     "summary": "From prescient works of science fiction to fascinating explorations of the human body, these are the books worth adding to your digital library."
-  },
-  {
-    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-    "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-    "publishedAt": "2026-12-01T20:42:45Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_2000,h_1125,c_limit/Science_Elonneuralink_v3.jpg",
-    "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization."
   }
 ]
