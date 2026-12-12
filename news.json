@@ -1,5 +1,13 @@
 [
   {
+    "title": "Everything we know so far about Anthropic’s powerful, internal Model 7",
+    "url": "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7",
+    "publishedAt": "2026-12-11T17:53:26Z",
+    "source": "VentureBeat",
+    "image": "https://images.ctfassets.net/jdtwqhzvc2n1/5igicOPo1u38JpCN2JknAm/0fa6e22363251f651d271be46dccb67d/Neon_CRT_signal_symphony.png?w=1200&h=675&fit=fill&f=center&q=80",
+    "summary": "Its off-trend no-CoT capability lets it silently execute reasoning equivalent to 14,000 tokens of written thought—leaving monitors with nothing to read at all."
+  },
+  {
     "title": "8 ways AI agents changed our holiday shopping during Cyber Week",
     "url": "https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/",
     "publishedAt": "2026-12-10T18:10:47Z",
@@ -86,13 +94,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b0d843e3811f756b3926f51/16:9/w_2400,h_1350,c_limit/113026-Energy%20Department.jpg",
     "summary": "ARPA-E, the federal agency tasked with placing bets on clean energy, has a new program to lay out small amounts of money on big ideas."
-  },
-  {
-    "title": "The 15 Best Books on Kindle+ Right Now",
-    "url": "https://www.wired.com/story/the-best-books-on-kindle-plus/",
-    "publishedAt": "2026-12-02T11:30:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b0f053cb2dea59f7d9bac67/16:9/w_2496,h_1404,c_limit/Best-Books-on-Kindle-Culture-1241076429.jpg",
-    "summary": "From prescient works of science fiction to fascinating explorations of the human body, these are the books worth adding to your digital library."
   }
 ]
