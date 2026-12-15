@@ -1,5 +1,13 @@
 [
   {
+    "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+    "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+    "publishedAt": "2026-12-13T10:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/16:9/w_2880,h_1620,c_limit/Origin-of-Life-cr.Mark-Belan-Lede.jpg",
+    "summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”"
+  },
+  {
     "title": "Everything we know so far about Anthropic’s powerful, internal Model 7",
     "url": "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7",
     "publishedAt": "2026-12-11T17:53:26Z",
@@ -86,13 +94,5 @@
     "source": "TechCrunch",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
     "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
-  },
-  {
-    "title": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
-    "url": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
-    "publishedAt": "2026-12-02T17:00:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b0d843e3811f756b3926f51/16:9/w_2400,h_1350,c_limit/113026-Energy%20Department.jpg",
-    "summary": "ARPA-E, the federal agency tasked with placing bets on clean energy, has a new program to lay out small amounts of money on big ideas."
   }
 ]
