@@ -1,5 +1,13 @@
 [
   {
+    "title": "Even Apple can’t make ‘health age’ a good idea",
+    "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+    "publishedAt": "2026-12-16T17:57:25Z",
+    "source": "The Verge",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&strip=all&crop=0,9.756192857701,100,80.487614284598",
+    "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES …"
+  },
+  {
     "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
     "url": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
     "publishedAt": "2026-12-16T11:30:00Z",
@@ -86,13 +94,5 @@
     "source": "The Verge",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
     "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real …"
-  },
-  {
-    "title": "Uncrustables Is the Nvidia of Snacks",
-    "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
-    "publishedAt": "2026-12-04T15:39:27Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b12d4e46098fa78b7518756/16:9/w_2400,h_1350,c_limit/GettyImages-2307926243.jpg",
-    "summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think."
   }
 ]
