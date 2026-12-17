@@ -1,5 +1,21 @@
 [
   {
+    "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+    "url": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+    "publishedAt": "2026-12-16T11:30:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b21a565e4dfde8c646d6fa9/16:9/w_2992,h_1683,c_limit/mileipacto.jpg",
+    "summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina."
+  },
+  {
+    "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+    "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+    "publishedAt": "2026-12-16T11:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/16:9/w_2400,h_1350,c_limit/WATT_MiraMurati_2537.jpg",
+    "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial."
+  },
+  {
     "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
     "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
     "publishedAt": "2026-12-14T11:00:00Z",
@@ -78,21 +94,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b12d4e46098fa78b7518756/16:9/w_2400,h_1350,c_limit/GettyImages-2307926243.jpg",
     "summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think."
-  },
-  {
-    "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
-    "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
-    "publishedAt": "2026-12-04T12:00:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b120fbd3d7bcd95c5d5fb80/16:9/w_1600,h_900,c_limit/Funneled-Into-Looksmaxxing-Culture.jpg",
-    "summary": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm."
-  },
-  {
-    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties | TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-    "publishedAt": "2026-12-03T15:49:22Z",
-    "source": "TechCrunch",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672",
-    "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal."
   }
 ]
