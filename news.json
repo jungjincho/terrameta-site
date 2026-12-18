@@ -1,5 +1,13 @@
 [
   {
+    "title": "How Higgsfield built a fast-growing business around AI video | TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "publishedAt": "2026-12-17T04:53:24Z",
+    "source": "TechCrunch",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760",
+    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+  },
+  {
     "title": "Even Apple can’t make ‘health age’ a good idea",
     "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
     "publishedAt": "2026-12-16T17:57:25Z",
@@ -86,13 +94,5 @@
     "source": "VentureBeat",
     "image": "https://images.ctfassets.net/jdtwqhzvc2n1/5kaScbOtghqxTBW6mY73Ur/1742f9bcdfa7fb0787f22f9588346545/Tiny_capybara_lifts_a_giant_purple_barbell__1_.png?w=1200&h=675&fit=fill&f=center&q=80",
     "summary": "For enterprise leaders balancing data security against rising cloud AI bills, Qwen4-35B-A3B turns private, self-hosted automation from a major data-center investment into software that runs directly on the laptops"
-  },
-  {
-    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "publishedAt": "2026-12-05T14:09:12Z",
-    "source": "The Verge",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
-    "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real …"
   }
 ]
