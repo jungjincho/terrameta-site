@@ -1,5 +1,21 @@
 [
   {
+    "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+    "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+    "publishedAt": "2026-12-17T21:19:42Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/16:9/w_1232,h_693,c_limit/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg",
+    "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions."
+  },
+  {
+    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+    "publishedAt": "2026-12-17T18:42:51Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b24106faacc37101073759e/16:9/w_2000,h_1125,c_limit/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg",
+    "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that."
+  },
+  {
     "title": "How Higgsfield built a fast-growing business around AI video | TechCrunch",
     "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
     "publishedAt": "2026-12-17T04:53:24Z",
@@ -78,21 +94,5 @@
     "source": "The Verge",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
     "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document…"
-  },
-  {
-    "title": "Hinge’s CEO Wants You to Get Offline",
-    "url": "https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/",
-    "publishedAt": "2026-12-08T11:30:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b1360011a8bb8dfb13e5b52/16:9/w_1360,h_765,c_limit/Big-Interview-UV-Solo-Jackie-Jantos.jpg",
-    "summary": "Jackie Jantos runs one of few dating apps still in growth mode. In this week’s Big Interview, she breaks down the dating recession, the shortcomings of AI, and why finding love should be hard work."
-  },
-  {
-    "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
-    "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
-    "publishedAt": "2026-12-06T05:47:02Z",
-    "source": "VentureBeat",
-    "image": "https://images.ctfassets.net/jdtwqhzvc2n1/5kaScbOtghqxTBW6mY73Ur/1742f9bcdfa7fb0787f22f9588346545/Tiny_capybara_lifts_a_giant_purple_barbell__1_.png?w=1200&h=675&fit=fill&f=center&q=80",
-    "summary": "For enterprise leaders balancing data security against rising cloud AI bills, Qwen4-35B-A3B turns private, self-hosted automation from a major data-center investment into software that runs directly on the laptops"
   }
 ]
