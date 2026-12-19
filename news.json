@@ -1,5 +1,21 @@
 [
   {
+    "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+    "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+    "publishedAt": "2026-12-18T11:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/16:9/w_1696,h_954,c_limit/Get-WIRED-Books-Culture.jpg",
+    "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading."
+  },
+  {
+    "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+    "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
+    "publishedAt": "2026-12-18T11:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/16:9/w_1696,h_954,c_limit/Get-WIRED-TV-Culture.jpg",
+    "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed."
+  },
+  {
     "title": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU",
     "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
     "publishedAt": "2026-12-18T03:51:16Z",
@@ -78,21 +94,5 @@
     "source": "VentureBeat",
     "image": "https://images.ctfassets.net/jdtwqhzvc2n1/5igicOPo1u38JpCN2JknAm/0fa6e22363251f651d271be46dccb67d/Neon_CRT_signal_symphony.png?w=1200&h=675&fit=fill&f=center&q=80",
     "summary": "Its off-trend no-CoT capability lets it silently execute reasoning equivalent to 14,000 tokens of written thought—leaving monitors with nothing to read at all."
-  },
-  {
-    "title": "8 ways AI agents changed our holiday shopping during Cyber Week",
-    "url": "https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/",
-    "publishedAt": "2026-12-10T18:10:47Z",
-    "source": "ZDNet",
-    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/aishoppingGettyImages-2151984085.jpg?resize=1200,675",
-    "summary": "Retailers with shopper agents grew sales 69% faster than traditional retailers, according to Salesforce research."
-  },
-  {
-    "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-    "publishedAt": "2026-12-10T08:00:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/16:9/w_2400,h_1350,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
-    "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory."
   }
 ]
