@@ -1,5 +1,13 @@
 [
   {
+    "title": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU",
+    "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
+    "publishedAt": "2026-12-18T03:51:16Z",
+    "source": "VentureBeat",
+    "image": "https://images.ctfassets.net/jdtwqhzvc2n1/3vA8sarHXtK8QV4g187QiE/308a5182bea902a376ad9a11fe9ca2d6/Sinister_Cats_and_the_Glowing_CRT__1_.png?w=1200&h=675&fit=fill&f=center&q=80",
+    "summary": "Although considerably smaller than their predecessor, both models remain too large in total parameter count—and therefore in digital memory requirements—to run natively on standard consumer or corporate-issued desktop computers or laptops."
+  },
+  {
     "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
     "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
     "publishedAt": "2026-12-17T21:19:42Z",
@@ -86,13 +94,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/16:9/w_2400,h_1350,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
     "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory."
-  },
-  {
-    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-    "publishedAt": "2026-12-09T11:21:14Z",
-    "source": "The Verge",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-    "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document…"
   }
 ]
