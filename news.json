@@ -1,5 +1,13 @@
 [
   {
+    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+    "publishedAt": "2026-12-18T12:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/16:9/w_1600,h_900,c_limit/Duolingo-Mass-Exodus-Business.jpg",
+    "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow."
+  },
+  {
     "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
     "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
     "publishedAt": "2026-12-18T11:00:00Z",
@@ -86,13 +94,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/16:9/w_2880,h_1620,c_limit/Origin-of-Life-cr.Mark-Belan-Lede.jpg",
     "summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”"
-  },
-  {
-    "title": "Everything we know so far about Anthropic’s powerful, internal Model 7",
-    "url": "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7",
-    "publishedAt": "2026-12-11T17:53:26Z",
-    "source": "VentureBeat",
-    "image": "https://images.ctfassets.net/jdtwqhzvc2n1/5igicOPo1u38JpCN2JknAm/0fa6e22363251f651d271be46dccb67d/Neon_CRT_signal_symphony.png?w=1200&h=675&fit=fill&f=center&q=80",
-    "summary": "Its off-trend no-CoT capability lets it silently execute reasoning equivalent to 14,000 tokens of written thought—leaving monitors with nothing to read at all."
   }
 ]
