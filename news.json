@@ -1,5 +1,21 @@
 [
   {
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "publishedAt": "2026-12-21T21:52:38Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/16:9/w_1600,h_900,c_limit/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI."
+  },
+  {
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "publishedAt": "2026-12-21T14:51:20Z",
+    "source": "The Verge",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senio…"
+  },
+  {
     "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
     "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
     "publishedAt": "2026-12-21T10:45:00Z",
@@ -78,21 +94,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b21a565e4dfde8c646d6fa9/16:9/w_2992,h_1683,c_limit/mileipacto.jpg",
     "summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina."
-  },
-  {
-    "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-    "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-    "publishedAt": "2026-12-16T11:00:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/16:9/w_2400,h_1350,c_limit/WATT_MiraMurati_2537.jpg",
-    "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial."
-  },
-  {
-    "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
-    "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-    "publishedAt": "2026-12-14T11:00:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b1c84d83149b552e5f66d5c/16:9/w_2400,h_1350,c_limit/JensenFeature-1214-v7.jpg",
-    "summary": "Here is your step-by-step guide to how they built China’s illicit chip pipeline and cashed in."
   }
 ]
