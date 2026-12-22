@@ -1,5 +1,13 @@
 [
   {
+    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+    "publishedAt": "2026-12-21T10:45:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/16:9/w_2400,h_1350,c_limit/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
+    "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it."
+  },
+  {
     "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
     "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
     "publishedAt": "2026-12-18T12:00:00Z",
@@ -86,13 +94,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b1c84d83149b552e5f66d5c/16:9/w_2400,h_1350,c_limit/JensenFeature-1214-v7.jpg",
     "summary": "Here is your step-by-step guide to how they built China’s illicit chip pipeline and cashed in."
-  },
-  {
-    "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
-    "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
-    "publishedAt": "2026-12-13T10:00:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/16:9/w_2880,h_1620,c_limit/Origin-of-Life-cr.Mark-Belan-Lede.jpg",
-    "summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”"
   }
 ]
