@@ -1,5 +1,13 @@
 [
   {
+    "title": "No human in the loop",
+    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+    "publishedAt": "2026-12-23T11:57:01Z",
+    "source": "The Verge",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,3.4453986148216,100,93.109202770357",
+    "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it r…"
+  },
+  {
     "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
     "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
     "publishedAt": "2026-12-22T11:00:00Z",
@@ -86,13 +94,5 @@
     "source": "TechCrunch",
     "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760",
     "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
-  },
-  {
-    "title": "Even Apple can’t make ‘health age’ a good idea",
-    "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-    "publishedAt": "2026-12-16T17:57:25Z",
-    "source": "The Verge",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&strip=all&crop=0,9.756192857701,100,80.487614284598",
-    "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES …"
   }
 ]
