@@ -1,5 +1,13 @@
 [
   {
+    "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+    "publishedAt": "2026-12-24T11:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/16:9/w_1200,h_675,c_limit/Religious%20AI%20final.jpg",
+    "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger."
+  },
+  {
     "title": "No human in the loop",
     "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
     "publishedAt": "2026-12-23T11:57:01Z",
@@ -86,13 +94,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b24106faacc37101073759e/16:9/w_2000,h_1125,c_limit/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg",
     "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that."
-  },
-  {
-    "title": "How Higgsfield built a fast-growing business around AI video | TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "publishedAt": "2026-12-17T04:53:24Z",
-    "source": "TechCrunch",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760",
-    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
   }
 ]
