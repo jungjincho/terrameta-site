@@ -1,5 +1,13 @@
 [
   {
+    "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+    "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+    "publishedAt": "2026-12-27T11:30:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/16:9/w_2880,h_1620,c_limit/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg",
+    "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature."
+  },
+  {
     "title": "2026 was the year AI pace-quitting became a thing | TechCrunch",
     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "publishedAt": "2026-12-25T23:25:29Z",
@@ -22,6 +30,14 @@
     "source": "The Verge",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,3.4453986148216,100,93.109202770357",
     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it r…"
+  },
+  {
+    "title": "The AI race to where?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "publishedAt": "2026-12-22T19:04:50Z",
+    "source": "The Verge",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+    "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrent…"
   },
   {
     "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
@@ -78,21 +94,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/16:9/w_1696,h_954,c_limit/Get-WIRED-TV-Culture.jpg",
     "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed."
-  },
-  {
-    "title": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU",
-    "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
-    "publishedAt": "2026-12-18T03:51:16Z",
-    "source": "VentureBeat",
-    "image": "https://images.ctfassets.net/jdtwqhzvc2n1/3vA8sarHXtK8QV4g187QiE/308a5182bea902a376ad9a11fe9ca2d6/Sinister_Cats_and_the_Glowing_CRT__1_.png?w=1200&h=675&fit=fill&f=center&q=80",
-    "summary": "Although considerably smaller than their predecessor, both models remain too large in total parameter count—and therefore in digital memory requirements—to run natively on standard consumer or corporate-issued desktop computers or laptops."
-  },
-  {
-    "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-    "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-    "publishedAt": "2026-12-17T21:19:42Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/16:9/w_1232,h_693,c_limit/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg",
-    "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions."
   }
 ]
