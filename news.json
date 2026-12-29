@@ -1,5 +1,29 @@
 [
   {
+    "title": "Math Drama Is Officially the Sexiest Drama",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+    "publishedAt": "2026-12-28T11:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/16:9/w_1200,h_675,c_limit/Spicy%20math%20final.jpg",
+    "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?"
+  },
+  {
+    "title": "Carbon Removal’s New Hero? Big Oil",
+    "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+    "publishedAt": "2026-12-28T11:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b1c746130365752dbb1d94d/16:9/w_3181,h_1789,c_limit/wired-etw-big-oil-carbon-4x3.jpg",
+    "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer."
+  },
+  {
+    "title": "The Most Dangerous People on the Internet in 2026",
+    "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+    "publishedAt": "2026-12-28T10:00:00Z",
+    "source": "Wired",
+    "image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/16:9/w_2400,h_1350,c_limit/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
+    "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year."
+  },
+  {
     "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
     "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
     "publishedAt": "2026-12-27T11:30:00Z",
@@ -70,29 +94,5 @@
     "source": "Wired",
     "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/16:9/w_2400,h_1350,c_limit/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
     "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it."
-  },
-  {
-    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-    "publishedAt": "2026-12-18T12:00:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/16:9/w_1600,h_900,c_limit/Duolingo-Mass-Exodus-Business.jpg",
-    "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow."
-  },
-  {
-    "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-    "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-    "publishedAt": "2026-12-18T11:00:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/16:9/w_1696,h_954,c_limit/Get-WIRED-Books-Culture.jpg",
-    "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading."
-  },
-  {
-    "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-    "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
-    "publishedAt": "2026-12-18T11:00:00Z",
-    "source": "Wired",
-    "image": "https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/16:9/w_1696,h_954,c_limit/Get-WIRED-TV-Culture.jpg",
-    "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed."
   }
 ]
